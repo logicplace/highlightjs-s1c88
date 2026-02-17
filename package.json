@@ -1,0 +1,27 @@
+{
+	"name": "highlightjs-s1c88",
+	"version": "0.1.0",
+	"description": "highlight.js syntax definition for Epson's S1C88 assembly",
+	"main": "src/s1c88.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/logicplace/highlightjs-s1c88.git"
+	},
+	"keywords": [
+		"s1c88",
+		"assembly",
+		"assembler",
+		"highlight.js",
+		"highlightjs",
+		"syntax"
+	],
+	"author": "Sapphire Becker",
+	"license": "MIT",
+	"bugs": {
+		"url": "https://github.com/logicplace/highlightjs-s1c88/issues"
+	},
+	"homepage": "https://github.com/logicplace/highlightjs-s1c88"
+}
